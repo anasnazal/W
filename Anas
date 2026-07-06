@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>W Plus | Be Different</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#fff;
+color:#111;
+overflow-x:hidden;
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+overflow:hidden;
+
+background:
+linear-gradient(rgba(255,255,255,.65),rgba(255,255,255,.65)),
+url("https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+
+}
+
+.blur{
+
+position:absolute;
+
+width:420px;
+height:420px;
+
+background:#000;
+
+opacity:.05;
+
+border-radius:50%;
+
+filter:blur(100px);
+
+animation:move 10s infinite alternate;
+
+}
+
+@keyframes move{
+
+from{
+
+transform:translate(-150px,-120px);
+
+}
+
+to{
+
+transform:translate(170px,140px);
+
+}
+
+}
+
+.content{
+
+text-align:center;
+
+z-index:10;
+
+animation:fade 1.5s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.logo{
+
+width:120px;
+height:120px;
+
+border:3px solid #111;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+font-size:55px;
+
+font-weight:800;
+
+margin:auto;
+
+margin-bottom:25px;
+
+background:white;
+
+}
+
+h1{
+
+font-size:58px;
+letter-spacing:2px;
+
+}
+
+h2{
+
+font-size:17px;
+
+font-weight:400;
+
+letter-spacing:10px;
+
+margin-top:10px;
+
+color:#666;
+
+text-transform:uppercase;
+
+}
+
+.buttons{
+
+margin-top:55px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+width:330px;
+
+margin-left:auto;
+margin-right:auto;
+
+}
+
+.btn{
+
+padding:18px;
+
+border-radius:16px;
+
+text-decoration:none;
+
+font-size:18px;
+
+font-weight:600;
+
+background:#111;
+
+color:white;
+
+transition:.3s;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+}
+
+.products{
+
+padding:90px 8%;
+
+}
+
+.title{
+
+font-size:36px;
+
+margin-bottom:45px;
+
+text-align:center;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+gap:30px;
+
+}
+
+.item{
+
+border-radius:24px;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.3s;
+
+background:white;
+
+}
+
+.item:hover{
+
+transform:translateY(-10px);
+
+}
+
+.item img{
+
+width:100%;
+
+height:280px;
+
+object-fit:cover;
+
+}
+
+.item h3{
+
+padding:20px;
+
+text-align:center;
+
+}
+
+footer{
+
+padding:45px;
+
+background:#111;
+
+color:white;
+
+text-align:center;
+
+margin-top:70px;
+
+}
+
+.social{
+
+margin-top:20px;
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+}
+
+.social a{
+
+color:white;
+
+font-size:28px;
+
+transition:.3s;
+
+}
+
+.social a:hover{
+
+transform:scale(1.2);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="blur"></div>
+
+<div class="content">
+
+<div class="logo">
+
+W
+
+</div>
+
+<h1>W Plus</h1>
+
+<h2>Be Different</h2>
+
+<div class="buttons">
+
+<a class="btn" href="https://www.instagram.com/w.plus.5" target="_blank">
+
+<i class="fab fa-instagram"></i>
+
+Instagram
+
+</a>
+
+<a class="btn" href="https://wa.me/message/JFJSQIQALU3DD1" target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+WhatsApp
+
+</a>
+
+<a class="btn" href="https://www.tiktok.com/@w.plus4" target="_blank">
+
+<i class="fab fa-tiktok"></i>
+
+TikTok
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<h2 class="title">
+
+Latest Collection
+
+</h2>
+
+<div class="grid">
+
+<div class="item">
+
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80">
+
+<h3>Premium T-Shirts</h3>
+
+</div>
+
+<div class="item">
+
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80">
+
+<h3>New Fashion</h3>
+
+</div>
+
+<div class="item">
+
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80">
+
+<h3>Exclusive Style</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>W Plus</h2>
+
+<p>Be Different</p>
+
+<div class="social">
+
+<a href="https://www.instagram.com/w.plus.5"><i class="fab fa-instagram"></i></a>
+
+<a href="https://wa.me/message/JFJSQIQALU3DD1"><i class="fab fa-whatsapp"></i></a>
+
+<a href="https://www.tiktok.com/@w.plus4"><i class="fab fa-tiktok"></i></a>
+
+</div>
+
+<p style="margin-top:25px;">
+© 2026 W Plus. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
